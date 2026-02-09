@@ -9,8 +9,8 @@ The goal of this challenge is to build a Recipe page as close as possible to the
 
 
 ### Links
-- Live Site: https://eng-mohamedhosny.github.io/Recipe page/
-- Repository: https://github.com/Eng-MohamedHosny/Recipe page
+- Live Site: 
+- Repository: https://github.com/Eng-MohamedHosny/Recipe-Page
 
 ---
 
