@@ -119,16 +119,17 @@ main {
   align-items: center;
   padding: var(--spacing-1600) var(--spacing-600);
 }
+main::selection {
+    background: var(--stone-100);
+}
 .recipe-card {
   max-width: 73.6rem;
-  /* max-height: 1700px; this is temp  it should be flexiable to the recipe content; */
   background: var(--white);
   padding: var(--spacing-500);
   border-radius: var(--spacing-300);
 }
 .recipe-card .top-image {
   max-width: 65.6rem;
-  /* height: 30rem; */
   border-radius: var(--spacing-150);
   overflow: hidden;
   margin-bottom: var(--spacing-500);
@@ -136,7 +137,6 @@ main {
 .recipe-card .top-image img {
   width: 100%;
   height: 100%;
-  /* object-fit: cover; */
 }
 .recipe-card .content {
   display: flex;
@@ -245,9 +245,7 @@ main {
   color: var(--Brown-800);
   font-weight: bold;
 }
-
 /* Nutrition Section */
-
 .nutrition-section {
   display: flex;
   flex-direction: column;
@@ -287,13 +285,12 @@ tr:not(:last-child) th,
 tr:not(:last-child) td {
   border-bottom: 1px solid var(--stone-150);
 }
-
 @media (max-width: 768px) {
   .recipe-card {
     max-width: 616px;
   }
 }
-@media (max-width:575px) {
+@media (max-width: 575px) {
   main {
     padding: 0;
   }
